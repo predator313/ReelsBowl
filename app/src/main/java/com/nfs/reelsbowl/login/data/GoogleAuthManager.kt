@@ -9,7 +9,7 @@ import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.FirebaseUser
 import com.google.firebase.auth.GoogleAuthProvider
-import com.nfs.reelsbowl.R
+import com.nfs.reelsbowl.BuildConfig
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -46,9 +46,9 @@ class GoogleAuthManager @Inject constructor(
 
     suspend fun signIn(activity: Context) {
         // Step 1: ask Google for an ID token. The client ID must be the *Web* client ID,
-        // which google-services.json generates as R.string.default_web_client_id.
+        // injected at build time from secrets.properties as BuildConfig.WEB_CLIENT_ID.
         val googleOption = GetSignInWithGoogleOption
-            .Builder(context.getString(R.string.default_web_client_id))
+            .Builder(BuildConfig.WEB_CLIENT_ID)
             .build()
         val request = GetCredentialRequest.Builder()
             .addCredentialOption(googleOption)

@@ -30,5 +30,4 @@
     <!-- Home placeholder -->
     <string name="home_greeting">Welcome, %1$s</string>
     <string name="home_sign_out">Sign out</string>
-    <string name="default_web_client_id">27122254712-9ca621s29pkb8b8iruf313tgf1a2h0sq.apps.googleusercontent.com</string>
 </resources>
