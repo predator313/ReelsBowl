@@ -11,7 +11,7 @@ import androidx.compose.ui.Modifier
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.nfs.reelsbowl.login.presentation.AuthViewModel
-import com.nfs.reelsbowl.ui.navigation.ReelsBowlNavHost
+import com.nfs.reelsbowl.navigation.ReelsBowlNavHost
 import com.nfs.reelsbowl.ui.theme.ReelsBowlTheme
 import dagger.hilt.android.AndroidEntryPoint
 

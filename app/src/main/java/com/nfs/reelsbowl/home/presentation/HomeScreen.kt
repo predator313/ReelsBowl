@@ -1,4 +1,4 @@
-package com.nfs.reelsbowl.ui.home
+package com.nfs.reelsbowl.home.presentation
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column

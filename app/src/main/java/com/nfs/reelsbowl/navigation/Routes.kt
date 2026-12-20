@@ -1,4 +1,4 @@
-package com.nfs.reelsbowl.ui.navigation
+package com.nfs.reelsbowl.navigation
 
 import kotlinx.serialization.Serializable
 

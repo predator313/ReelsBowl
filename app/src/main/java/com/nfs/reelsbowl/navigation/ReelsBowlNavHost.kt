@@ -1,4 +1,4 @@
-package com.nfs.reelsbowl.ui.navigation
+package com.nfs.reelsbowl.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -9,7 +9,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.nfs.reelsbowl.login.presentation.LoginRoute as LoginScreenRoute
-import com.nfs.reelsbowl.ui.home.HomeRoute as HomeScreenRoute
+import com.nfs.reelsbowl.home.presentation.HomeRoute as HomeScreenRoute
 
 @Composable
 fun ReelsBowlNavHost(
